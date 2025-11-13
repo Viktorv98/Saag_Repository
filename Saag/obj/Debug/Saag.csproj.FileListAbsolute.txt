@@ -1,0 +1,221 @@
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Saag.exe.config
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Saag.exe
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Saag.pdb
+C:\Users\Pimini\source\repos\Saag\obj\Debug\MainWindow.g.cs
+C:\Users\Pimini\source\repos\Saag\obj\Debug\App.g.cs
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag_MarkupCompile.cache
+C:\Users\Pimini\source\repos\Saag\obj\Debug\MainWindow.baml
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.g.resources
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.csproj.CoreCompileInputs.cache
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.exe
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.pdb
+C:\Users\Pimini\source\repos\Saag\bin\Debug\LiveCharts.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\LiveChartsCore.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.Wpf.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.Wpf.Shared.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Buffers.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Memory.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Text.Json.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.ValueTuple.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\LiveChartsCore.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.Wpf.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\OxyPlot.Wpf.Shared.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Buffers.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Memory.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Text.Json.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.ValueTuple.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\dateSignals.db
+C:\Users\Pimini\source\repos\Saag\bin\Debug\EntityFramework.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\EntityFramework.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Data.SQLite.dll
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.csproj.AssemblyReference.cache
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag.csproj.Up2Date
+C:\Users\Pimini\source\repos\Saag\bin\Debug\x86\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\x64\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag\obj\Debug\Saag_Content.g.cs
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\System.Data.SQLite.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\x86\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\x64\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\dateSignals.db
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Saag.exe.config
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Saag.exe
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Saag.pdb
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\EntityFramework.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\EntityFramework.SqlServer.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\LiveCharts.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\LiveCharts.Wpf.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\LiveChartsCore.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Microsoft.Data.Sqlite.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.Shared.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\SQLitePCLRaw.core.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Buffers.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Data.SQLite.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Data.SQLite.EF6.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Data.SQLite.Linq.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Memory.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Numerics.Vectors.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Text.Encodings.Web.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Text.Json.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.ValueTuple.dll
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\EntityFramework.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\EntityFramework.SqlServer.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\LiveChartsCore.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\Microsoft.Data.Sqlite.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.Shared.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Buffers.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Data.SQLite.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Memory.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Numerics.Vectors.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Text.Encodings.Web.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Text.Json.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.Threading.Tasks.Extensions.xml
+C:\Users\Pimini\source\repos\Saag\bin\Debug\net48\System.ValueTuple.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\x86\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\x64\sqlite3.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\dateSignals.db
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Saag.exe.config
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Saag.exe
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Saag.pdb
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\EntityFramework.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\EntityFramework.SqlServer.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\LiveCharts.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\LiveCharts.Wpf.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\LiveChartsCore.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Microsoft.Data.Sqlite.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.Wpf.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.Wpf.Shared.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\SQLitePCLRaw.core.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Buffers.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Data.SQLite.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Data.SQLite.EF6.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Data.SQLite.Linq.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Memory.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Numerics.Vectors.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Text.Encodings.Web.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Text.Json.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.ValueTuple.dll
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\EntityFramework.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\EntityFramework.SqlServer.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\LiveChartsCore.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\Microsoft.Data.Sqlite.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.Wpf.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\OxyPlot.Wpf.Shared.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Buffers.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Data.SQLite.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Memory.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Numerics.Vectors.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Text.Encodings.Web.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Text.Json.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.Threading.Tasks.Extensions.xml
+C:\Users\Pimini\source\repos\Saag — копия\bin\Debug\net48\System.ValueTuple.xml
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.csproj.AssemblyReference.cache
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\MainWindow.baml
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\MainWindow.g.cs
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\App.g.cs
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag_Content.g.cs
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag_MarkupCompile.cache
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.g.resources
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.csproj.CoreCompileInputs.cache
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.csproj.Up2Date
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.exe
+C:\Users\Pimini\source\repos\Saag — копия\obj\Debug\Saag.pdb
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\x86\sqlite3.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\x64\sqlite3.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\dateSignals.db
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Saag.exe.config
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Saag.exe
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Saag.pdb
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\EntityFramework.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\EntityFramework.SqlServer.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\LiveCharts.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\LiveCharts.Wpf.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\LiveChartsCore.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Microsoft.Data.Sqlite.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.Shared.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\SQLitePCLRaw.core.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Buffers.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Data.SQLite.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Data.SQLite.EF6.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Data.SQLite.Linq.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Memory.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Numerics.Vectors.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Text.Encodings.Web.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Text.Json.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.ValueTuple.dll
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\EntityFramework.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\EntityFramework.SqlServer.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\LiveChartsCore.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\Microsoft.Data.Sqlite.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\OxyPlot.Wpf.Shared.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Buffers.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Data.SQLite.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Memory.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Numerics.Vectors.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Text.Encodings.Web.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Text.Json.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.Threading.Tasks.Extensions.xml
+C:\Users\Pimini\source\repos\repos\Saag\bin\Debug\net48\System.ValueTuple.xml
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.csproj.AssemblyReference.cache
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\MainWindow.baml
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\MainWindow.g.cs
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\App.g.cs
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag_Content.g.cs
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag_MarkupCompile.cache
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.g.resources
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.csproj.CoreCompileInputs.cache
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.csproj.Up2Date
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.exe
+C:\Users\Pimini\source\repos\repos\Saag\obj\Debug\Saag.pdb

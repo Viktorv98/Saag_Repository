@@ -1,0 +1,2654 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LiveChartsCore.SkiaSharpView.Uno.WinUI</name>
+    </assembly>
+    <members>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.GeoMap">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.GeoMap"/> class.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.ActiveMapProperty">
+            <summary>
+            The active map property
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.SyncContextProperty">
+            <summary>
+            The sync context property.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.ViewCommandProperty">
+            <summary>
+            The sync context property.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.MapProjectionProperty">
+            <summary>
+            The map projection property
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.SeriesProperty">
+            <summary>
+            The series property
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.StrokeProperty">
+            <summary>
+            The stroke property
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.FillProperty">
+            <summary>
+            The fill property
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.AutoUpdateEnabled">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.AutoUpdateEnabled" />
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.LiveChartsCore#Geo#IGeoMapView#DesignerMode">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.DesignerMode" />
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.SyncContext">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.SyncContext" />
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.ViewCommand">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.ViewCommand" />
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.Canvas">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Canvas"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.ActiveMap">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.ActiveMap"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.LiveChartsCore#Geo#IGeoMapView#Width">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Width"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.LiveChartsCore#Geo#IGeoMapView#Height">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Height"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.MapProjection">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.MapProjection"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.Stroke">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Stroke"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.Fill">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Fill"/>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.Series">
+            <inheritdoc cref="P:LiveChartsCore.Geo.IGeoMapView.Series"/>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.GeoMap.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.CartesianChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.CartesianChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.CartesianChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.CartesianChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas">
+            <summary>
+            The motion canvas control for WinUI and Uno Platform.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas.#ctor(System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas"/> class.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas.CanvasCore">
+            <inheritdoc cref="T:LiveChartsCore.Motion.CoreMotionCanvas"/>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MotionCanvas.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.PieChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PieChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PieChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PieChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.PolarChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IPolarChartView" />
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PolarChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PolarChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PolarChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.GPURenderMode.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.GPURenderMode.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.GPURenderMode.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.CPURenderMode.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.CPURenderMode.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.Rendering.CPURenderMode.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener">
+            <summary>
+            Listens for changes to the Application Theme.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.CurrentTheme">
+            <summary>
+            Gets or sets the Current Theme.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.DispatcherQueue">
+            <summary>
+            Gets or sets which DispatcherQueue is used to dispatch UI updates.
+            </summary>
+        </member>
+        <member name="E:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.ThemeChanged">
+            <summary>
+            An event that fires if the Theme changes.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.#ctor(System.Action,Microsoft.UI.Dispatching.DispatcherQueue)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener"/> class.
+            </summary>
+            <param name="action">The action to perform when the theme changes.</param>
+            <param name="dispatcherQueue">The DispatcherQueue that should be used to dispatch UI updates, or null if this is being called from the UI thread.</param>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.UpdateProperties">
+            <summary>
+            Set our current properties and fire a change notification.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.Listen">
+            <summary>
+            Adds the event handlers to listen for theme changes.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ThemeListener.Dispose">
+            <summary>
+            Disposes of the ThemeListener.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries">
+            <summary>
+            A base series class for XAML-based series in LiveCharts.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries"/> class.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.AdditionalVisualStatesProperty">
+            <summary>
+            The AdditionalVisualStates property, which holds additional visual states for the series.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.AdditionalVisualStates">
+            <summary>
+            Gets the additional visual states for the series.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.WrappedSeries">
+            <summary>
+            Gets the wrapped series that this XAML series represents.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.ValuesMap(System.Object)">
+            <summary>
+            Maps the specified value to the underlying series' values collection.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlSeries.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.BaseXamlAxis`1">
+            <summary>
+            The base class for XAML-based axes in LiveCharts.
+            </summary>
+            <typeparam name="T">The type of the axis.</typeparam>
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.Axis"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseXamlAxis`1.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseXamlAxis`1.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseXamlAxis`1.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlAxis">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.Axis"/>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAxis.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAxis.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAxis.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.DateTimeAxis"/>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.IntervalProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.Interval"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.Interval">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.Interval"/> property.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.DateFormatterProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.DateFormatter"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.DateFormatter">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.DateFormatter"/> property.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDateTimeAxis.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.TimeSpanAxis"/>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.IntervalProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.Interval"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.Interval">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.Interval"/> property.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.TimeFormatterProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.TimeFormatter"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.TimeFormatter">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.TimeFormatter"/> property.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlTimeSpanAxis.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.LogarithmicAxis"/>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.LogBaseProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.LogBase"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.LogBase">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.LogBase"/> property.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLogarithmicAxis.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.ColumnSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.RowSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.LineSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.StepLineSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.ScatterSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.CandlesticksSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.BoxSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.HeatSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.PolarLineSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.StackedAreaSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.StackedStepAreaSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.StackedColumnSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`3">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.StackedRowSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`3.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`3.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`3.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.#ctor">
+            <inheritdoc cref="M:LiveChartsCore.SkiaSharpView.PieSeries`3.#ctor"/>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.GaugeValueProperty">
+            <summary>
+               The <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.GaugeValue"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.GaugeValue">
+            <summary>
+               Gets or sets the <see cref="P:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.GaugeValue"/> property.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`2.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeBackgroundSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3"/>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeBackgroundSeries.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeBackgroundSeries.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeBackgroundSeries.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularGaugeSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3"/>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularGaugeSeries.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularGaugeSeries.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularGaugeSeries.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlDrawnLabelVisual">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.VisualElements.DrawnLabelVisual"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDrawnLabelVisual.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDrawnLabelVisual.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlDrawnLabelVisual.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlRectangularSection">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.RectangularSection"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRectangularSection.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRectangularSection.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlRectangularSection.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlNeedle">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.VisualElements.NeedleVisual"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlNeedle.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlNeedle.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlNeedle.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularTicks">
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.VisualElements.AngularTicksVisual"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularTicks.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularTicks.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlAngularTicks.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.SharedAxesPair">
+            <inheritdoc cref="T:LiveChartsCore.Generators.BaseSharedAxesPair"/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ChartPointState">
+            <inheritdoc cref="T:LiveChartsCore.Generators.BaseChartPointState"/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.Set">
+            <inheritdoc cref="T:LiveChartsCore.Generators.BaseSet"/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.SeriesCollection">
+            <summary>
+            A series collection for WPF XAML parser.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.AxesCollection">
+            <summary>
+            An axes collection for WPF XAML parser.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.PolarAxesCollection">
+            <summary>
+            An axes collection for WPF XAML parser.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.SectionsCollection">
+            <summary>
+            An axes collection for WPF XAML parser.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.VisualsCollection">
+            <summary>
+            An axes collection for WPF XAML parser.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarAxis">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PolarAxis"/>
+            <summary>
+            A <see cref="T:LiveChartsCore.SkiaSharpView.PolarAxis"/> instance for XAML.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarAxis.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarAxis.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarAxis.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.BaseExtension">
+            <summary>
+            The base LiveCharts extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseExtension.ProvideValue(Microsoft.UI.Xaml.IXamlServiceProvider)">
+            <summary>
+            Gets the value to provide for the extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseExtension.OnValueRequested(System.Object)">
+            <summary>
+            Gets the value to provide for the extension, <paramref name="serviceProvider"/> is
+            the UI framework service provider, in case required use #IF directives to cast it
+            to the UI framework type.
+            </summary>
+            <param name="serviceProvider">The service provider.</param>
+            <returns></returns>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention">
+            <summary>
+            The base skia paint extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.IsAntialias">
+            <summary>
+            Gets or sets a value indicating whether the paint should be antialias.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.StrokeWidth">
+            <summary>
+            Gets or sets the stroke width.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.StrokeCap">
+            <summary>
+            Gets or sets the stroke cap.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.StrokeMiter">
+            <summary>
+            Gets or sets the stroke miter.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.StrokeJoin">
+            <summary>
+            Gets or sets the stroke join.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.ImageFilter">
+            <summary>
+            Gets or sets the image filter.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.PathEffect">
+            <summary>
+            Gets or sets the path effect.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.FontFamily">
+            <summary>
+            Gets or sets the font family.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.FontWeight">
+            <summary>
+            Gets or sets the font weight.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.FontWidth">
+            <summary>
+            Gets or sets the font width.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.FontSlant">
+            <summary>
+            Gets or sets the font slant.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.TypefaceMatchesChar">
+            <summary>
+            Gets or sets a character to match the typeface to use.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.MapProperties(LiveChartsCore.SkiaSharpView.Painting.SkiaPaint)">
+            <summary>
+            Maps the properties to the paint.
+            </summary>
+            <param name="paint">The paint.</param>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.BaseSkiaPaintExtention.ParsePoint(System.String,SkiaSharp.SKPoint)">
+            <summary>
+            Parses the point.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.SolidColorPaintExtension">
+            <summary>
+            The solid color paint extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.SolidColorPaintExtension.Color">
+            <summary>
+            Gets or sets the color, default value is #00000000, and means to use the default color, normally
+            defines by the element being painted, for example the series color.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.SolidColorPaintExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension">
+            <summary>
+            The linear gradient paint extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.Colors">
+            <summary>
+            Gets or sets the colors separated by commas, default value is #00000000, and means to use the default color, normally
+            defines by the element being painted, for example the series color.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.StartPoint">
+            <summary>
+            Gets or sets the start point.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.EndPoint">
+            <summary>
+            Gets or sets the end point.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.ColorPositions">
+            <summary>
+            Gets or sets the colors positions separated by commas,
+            values should be in the range of 0 to 1,
+            these values indicate the relative positions of the colors, you can set that argument to null to equally
+            space the colors, default is null.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.TileMode">
+            <summary>
+            Gets or sets the tile mode.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.LinearGradientPaintExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension">
+            <summary>
+            The radial gradient paint extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.Colors">
+            <summary>
+            Gets or sets the colors separated by commas, default value is #00000000, and means to use the default color, normally
+            defines by the element being painted, for example the series color.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.Center">
+            <summary>
+            Gets or sets the center point.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.Radius">
+            <summary>
+            Gets or sets the radius.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.ColorPositions">
+            <summary>
+            Gets or sets the colors positions separated by commas,
+            values should be in the range of 0 to 1,
+            these values indicate the relative positions of the colors, you can set that argument to null to equally
+            space the colors, default is null.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.TileMode">
+            <summary>
+            Gets or sets the tile mode.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.RadialGradientPaintExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.FrameExtension">
+            <summary>
+            The frame extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.FrameExtension.Fill">
+            <summary>
+            Gets or sets the fill.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.FrameExtension.Stroke">
+            <summary>
+            Gets or sets the stroke.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.FrameExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension">
+            <summary>
+            The from shared axes extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.AxesPair">
+            <summary>
+            Gets or sets the pair instance.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.Element">
+            <summary>
+            Gets or sets the element.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.PairElement">
+            <summary>
+            The shared axes pair elements.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.PairElement.First">
+            <summary>
+            The first element.
+            </summary>
+        </member>
+        <member name="F:LiveChartsCore.SkiaSharpView.WinUI.FromSharedAxesExtension.PairElement.Second">
+            <summary>
+            The second element.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension">
+            <summary>
+            The drop shadow extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension"/> class.
+            </summary>
+            <param name="stringFormat">The string format example: "2,2,8,8,#000" or "2,2,8,#000" or "2,8,#000".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension.Value">
+            <summary>
+            The Shadow in string format example: "2,2,8,8,#000" or "2,2,8,#000" or "2,8,#000".
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ShadowExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.DashedExtension">
+            <summary>
+            The dashed extension.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.DashedExtension.Array">
+            <summary>
+            Gets or sets the dash array separated by commas.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.DashedExtension.Phase">
+            <summary>
+            Gets or sets the dash phase.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.DashedExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension">
+            <summary>
+            The padding extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension"/> class with a string format.
+            </summary>
+            <param name="stringFormat">The string format, example: "0,0" or "10,20,30,40".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension.Value">
+            <summary>
+            The value in string format, example: "0,0" or "10,20,30,40".
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PaddingExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension">
+            <summary>
+            The margin extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension"/> class with a string format.
+            </summary>
+            <param name="stringFormat">The string format, example: "0,0" or "10,20,30,40".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension.Value">
+            <summary>
+            The value in string format, example: "0,0" or "10,20,30,40".
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.MarginExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.PointExtension">
+            <summary>
+            The point extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PointExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.PointExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PointExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.PointExtension"/> class with a string format.
+            </summary>
+            <param name="stringFormat">The string format, example: "0,0" or "10,20".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.PointExtension.Value">
+            <summary>
+            The value in string format, example: "0,0" or "10,20".
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.PointExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension">
+            <summary>
+            The color array extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension"/> class with a string format.
+            </summary>
+            <param name="stringFormat">The string format, example: "#000,#FFF,#F00".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension.Values">
+            <summary>
+            Gets or sets the values in string format, example: "#000,#FFF,#F00".
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorArrayExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension">
+            <summary>
+            The color extension.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension"/> class with a string format.
+            </summary>
+            <param name="stringFormat">The string format, example: "#00000000" or "#FFF" or "#F00".</param>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension.Hex">
+            <summary>
+            The color in hex format, default value is #00000000.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ColorExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.FloatExtension">
+            <summary>
+            The float extension, becase WinUI parses numeric strings as double.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.FloatExtension.Value">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.FloatExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.ValuesExtension">
+            <summary>
+            The float extension, becase WinUI parses numeric strings as double.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.SkiaSharpView.WinUI.ValuesExtension.FromString">
+            <summary>
+            Gets or sets the collection, items separated by commas.
+            </summary>
+        </member>
+        <member name="M:LiveChartsCore.SkiaSharpView.WinUI.ValuesExtension.OnValueRequested(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlColumnSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.RowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.RowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlRowSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.RowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.LineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.LineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlLineSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.LineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StepLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StepLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStepLineSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StepLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ScatterSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ScatterSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlScatterSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.ScatterSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.CandlesticksSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.CandlesticksSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlCandlesticksSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.CandlesticksSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.BoxSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.BoxSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlBoxSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.BoxSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.HeatSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.HeatSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlHeatSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.HeatSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPieSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PolarLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PolarLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlPolarLineSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PolarLineSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedAreaSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedStepAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedStepAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedStepAreaSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedStepAreaSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedColumnSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedColumnSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`2">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedRowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedRowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlStackedRowSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.StackedRowSeries`3" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries`1">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`2" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.XamlGaugeSeries">
+            <inheritdoc cref="T:LiveChartsCore.SkiaSharpView.PieSeries`2" />
+        </member>
+        <member name="T:LiveChartsCore.SkiaSharpView.WinUI.GlobalStaticResources">
+            <summary>
+            Contains all the static resources defined for the application
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.EventArgs">
+            <summary>
+            Defines the screen event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.EventArgs"/> class.
+            </remarks>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="M:LiveChartsCore.Native.Events.EventArgs.#ctor(System.Object)">
+            <summary>
+            Defines the screen event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.EventArgs"/> class.
+            </remarks>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.EventArgs.OriginalEvent">
+            <summary>
+            Gets the original event.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.Handler">
+            <summary>
+            Defines the pinch event handler.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.PinchEventArgs">
+            <summary>
+            Defines the pinch event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="scale">The scale.</param>
+            <param name="pinchStart">The start.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="M:LiveChartsCore.Native.Events.PinchEventArgs.#ctor(System.Single,LiveChartsCore.Drawing.LvcPoint,System.Object)">
+            <summary>
+            Defines the pinch event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="scale">The scale.</param>
+            <param name="pinchStart">The start.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.PinchEventArgs.Scale">
+            <summary>
+            Gets the scale.
+            </summary>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.PinchEventArgs.PinchStart">
+            <summary>
+            Gets the pinch star location.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.PinchHandler">
+            <summary>
+            Defines the pinch event handler.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.PressedEventArgs">
+            <summary>
+            Defines the pointer event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="isSecondaryPress">Indicates whether the action is secondary.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="M:LiveChartsCore.Native.Events.PressedEventArgs.#ctor(LiveChartsCore.Drawing.LvcPoint,System.Boolean,System.Object)">
+            <summary>
+            Defines the pointer event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="isSecondaryPress">Indicates whether the action is secondary.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.PressedEventArgs.IsSecondaryPress">
+            <summary>
+            Gets a value indicating whether the action is a secondary press.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.PressedHandler">
+            <summary>
+            Defines the sreen event handler.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.ScreenEventArgs">
+            <summary>
+            Defines the screen event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="M:LiveChartsCore.Native.Events.ScreenEventArgs.#ctor(LiveChartsCore.Drawing.LvcPoint,System.Object)">
+            <summary>
+            Defines the screen event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.ScreenEventArgs.Location">
+            <summary>
+            Gets the pointer location.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.ScreenHandler">
+            <summary>
+            Defines the sreen event handler.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.ScrollEventArgs">
+            <summary>
+            Defines the scroll event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="scrollDelta">Indicates the scroll delta.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="M:LiveChartsCore.Native.Events.ScrollEventArgs.#ctor(LiveChartsCore.Drawing.LvcPoint,System.Double,System.Object)">
+            <summary>
+            Defines the scroll event args.
+            </summary>
+            <remarks>
+            Initializes a new instance of the <see cref="T:LiveChartsCore.Native.Events.ScreenEventArgs"/> class.
+            </remarks>
+            <param name="location">The pointer location.</param>
+            <param name="scrollDelta">Indicates the scroll delta.</param>
+            <param name="originalEvent">The original event.</param>
+        </member>
+        <member name="P:LiveChartsCore.Native.Events.ScrollEventArgs.ScrollDelta">
+            <summary>
+            Gets the scroll delta.
+            </summary>
+        </member>
+        <member name="T:LiveChartsCore.Native.Events.ScrollHandler">
+            <summary>
+            Defines the scrroll event handler.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="T:LiveChartsGeneratedCode.SourceGenCartesianChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.ICartesianChartView" />
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.MatchAxesScreenDataRatio">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.MatchAxesScreenDataRatio" />
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.ScalePixelsToData(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ScalePixelsToData(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.ScaleDataToPixels(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ScaleDataToPixels(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.CreateCoreChart">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.CreateCoreChart"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.ConfigureObserver(LiveChartsCore.Kernel.Observers.ChartObserver)">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.ConfigureObserver(LiveChartsCore.Kernel.Observers.ChartObserver)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.InitializeObservedProperties">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.InitializeObservedProperties"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.zoomMode">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ZoomMode"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.zoomingSpeed">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ZoomingSpeed"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.findingStrategy">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.FindingStrategy"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.xAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.XAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.yAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.YAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.sections">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.Sections"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.drawMarginFrame">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.DrawMarginFrame"/>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.TooltipFindingStrategy">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.FindingStrategy" />
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomModeProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomMode"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomMode">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ZoomMode"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomingSpeedProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomingSpeed"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.ZoomingSpeed">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.ZoomingSpeed"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.FindingStrategyProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.FindingStrategy"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.FindingStrategy">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.FindingStrategy"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.XAxesProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.XAxes"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.XAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.XAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.YAxesProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.YAxes"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.YAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.YAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.SectionsProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.Sections"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.Sections">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.Sections"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenCartesianChart.DrawMarginFrameProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenCartesianChart.DrawMarginFrame"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenCartesianChart.DrawMarginFrame">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.ICartesianChartView.DrawMarginFrame"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenCartesianChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsGeneratedCode.SourceGenChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView"/>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.CoreChart">
+            <summary>
+            Gets the core chart.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.ForceGPU">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.ForceGPU" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.Tooltip">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Tooltip" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.Legend">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Legend" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.ChartTheme">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.ChartTheme" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.UpdaterThrottler">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.UpdaterThrottler" />
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.AutoUpdateEnabled">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.AutoUpdateEnabled" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.Measuring">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.Measuring" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.UpdateFinished">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.UpdateFinished" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.UpdateStarted">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.UpdateStarted" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.DataPointerDown">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.DataPointerDown" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.HoveredPointsChanged">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.HoveredPointsChanged" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.ChartPointPointerDown">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.ChartPointPointerDown" />
+        </member>
+        <member name="E:LiveChartsGeneratedCode.SourceGenChart.VisualElementsPointerDown">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.VisualElementsPointerDown"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.CreateCoreChart">
+            <summary>
+            Creates the core chart instance for rendering and manipulation.
+            </summary>
+            <remarks>This method is abstract and must be implemented by derived classes to provide     a specific
+            chart type. The returned <see cref="T:LiveChartsCore.Chart"/> object represents the     foundational chart structure, which can
+            be further customized or populated     with data.</remarks>
+            <returns>A <see cref="T:LiveChartsCore.Chart"/> object that serves as the base chart instance.</returns>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.GetPointsAt(LiveChartsCore.Drawing.LvcPointD,LiveChartsCore.Measure.FindingStrategy,LiveChartsCore.Measure.FindPointFor)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.IChartView.GetPointsAt(LiveChartsCore.Drawing.LvcPointD,LiveChartsCore.Measure.FindingStrategy,LiveChartsCore.Measure.FindPointFor)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.GetVisualsAt(LiveChartsCore.Drawing.LvcPointD)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.IChartView.GetVisualsAt(LiveChartsCore.Drawing.LvcPointD)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.ConfigureObserver(LiveChartsCore.Kernel.Observers.ChartObserver)">
+            <summary>
+            Configures the observer properties.
+            </summary>
+            <param name="observe">The current observer.</param>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.InitializeObservedProperties">
+            <summary>
+            Initializes the observed properties.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.updateStartedCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.UpdateStarted"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.dataPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.DataPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.hoveredPointsChangedCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.HoveredPointsChanged"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.chartPointPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.ChartPointPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.visualElementsPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.VisualElementsPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.pointerPressedCommand">
+            <summary>
+            Ocurrs when the chart is pressed.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.pointerMoveCommand">
+            <summary>
+            Ocurrs when the pointer is moved over the chart.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.pointerReleasedCommand">
+            <summary>
+            Ocurrs when the pointer is released over the chart.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.animationsSpeed">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.AnimationsSpeed"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.easingFunction">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.EasingFunction"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.drawMargin">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.DrawMargin"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.legendPosition">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendPosition"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.tooltipPosition">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipPosition"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.legendTextPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendTextPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.legendBackgroundPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendBackgroundPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.legendTextSize">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendTextSize"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.tooltipTextPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipTextPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.tooltipBackgroundPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipBackgroundPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.tooltipTextSize">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipTextSize"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.syncContext">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.SyncContext"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.title">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Title"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.visualElements">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.VisualElements"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.series">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Series"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.seriesSource">
+            <summary>
+            Gets or sets the source of the series.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.seriesTemplate">
+            <summary>
+            Gets or sets the template used to create series from the <see cref="P:LiveChartsGeneratedCode.SourceGenChart.SeriesSource"/>.
+            </summary>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.OnObservedPropertyChanged(System.String,System.Object,System.Object)">
+            <summary>
+            Called when an observed property changes.
+            </summary>
+            <param name="propertyName">The property name.</param>
+            <param name="oldValue">The old property value.</param>
+            <param name="newValue">The new property value.</param>
+            <returns></returns>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:LiveChartsGeneratedCode.SourceGenChart"/> class.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.CoreCanvas">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.CoreCanvas"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.UpdateStartedCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.UpdateStartedCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.UpdateStartedCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.UpdateStarted"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.DataPointerDownCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.DataPointerDownCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.DataPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.DataPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.HoveredPointsChangedCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.HoveredPointsChangedCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.HoveredPointsChangedCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.HoveredPointsChanged"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.ChartPointPointerDownCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.ChartPointPointerDownCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.ChartPointPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.ChartPointPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.VisualElementsPointerDownCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.VisualElementsPointerDownCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.VisualElementsPointerDownCommand">
+            <inheritdoc cref="E:LiveChartsCore.Kernel.Sketches.IChartView.VisualElementsPointerDown"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.PointerPressedCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.PointerPressedCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.PointerPressedCommand">
+            <summary>
+            Ocurrs when the chart is pressed.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.PointerMoveCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.PointerMoveCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.PointerMoveCommand">
+            <summary>
+            Ocurrs when the pointer is moved over the chart.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.PointerReleasedCommandProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.PointerReleasedCommand"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.PointerReleasedCommand">
+            <summary>
+            Ocurrs when the pointer is released over the chart.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.AnimationsSpeedProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.AnimationsSpeed"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.AnimationsSpeed">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.AnimationsSpeed"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.EasingFunctionProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.EasingFunction"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.EasingFunction">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.EasingFunction"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.DrawMarginProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.DrawMargin"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.DrawMargin">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.DrawMargin"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.LegendPositionProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.LegendPosition"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.LegendPosition">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendPosition"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.TooltipPositionProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.TooltipPosition"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.TooltipPosition">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipPosition"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.LegendTextPaintProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.LegendTextPaint"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.LegendTextPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendTextPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.LegendBackgroundPaintProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.LegendBackgroundPaint"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.LegendBackgroundPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendBackgroundPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.LegendTextSizeProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.LegendTextSize"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.LegendTextSize">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.LegendTextSize"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.TooltipTextPaintProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.TooltipTextPaint"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.TooltipTextPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipTextPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.TooltipBackgroundPaintProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.TooltipBackgroundPaint"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.TooltipBackgroundPaint">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipBackgroundPaint"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.TooltipTextSizeProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.TooltipTextSize"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.TooltipTextSize">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.TooltipTextSize"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.SyncContextProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.SyncContext"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.SyncContext">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.SyncContext"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.TitleProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.Title"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.Title">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Title"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.VisualElementsProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.VisualElements"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.VisualElements">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.VisualElements"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.SeriesProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.Series"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.Series">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IChartView.Series"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.SeriesSourceProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.SeriesSource"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.SeriesSource">
+            <summary>
+            Gets or sets the source of the series.
+            </summary>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenChart.SeriesTemplateProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenChart.SeriesTemplate"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenChart.SeriesTemplate">
+            <summary>
+            Gets or sets the template used to create series from the <see cref="P:LiveChartsGeneratedCode.SourceGenChart.SeriesSource"/>.
+            </summary>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsGeneratedCode.SourceGenPieChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IPieChartView" />
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IChartView" />
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPieChart.CreateCoreChart">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.CreateCoreChart"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPieChart.InitializeObservedProperties">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.InitializeObservedProperties"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.isClockwise">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.IsClockwise"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.initialRotation">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.InitialRotation"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.maxAngle">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MaxAngle"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.maxValue">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MaxValue"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.minValue">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MinValue"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.IsClockwiseProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPieChart.IsClockwise"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPieChart.IsClockwise">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.IsClockwise"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.InitialRotationProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPieChart.InitialRotation"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPieChart.InitialRotation">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.InitialRotation"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.MaxAngleProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPieChart.MaxAngle"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPieChart.MaxAngle">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MaxAngle"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.MaxValueProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPieChart.MaxValue"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPieChart.MaxValue">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MaxValue"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPieChart.MinValueProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPieChart.MinValue"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPieChart.MinValue">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPieChartView.MinValue"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPieChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPieChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPieChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:LiveChartsGeneratedCode.SourceGenPolarChart">
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IPolarChartView" />
+            <inheritdoc cref="T:LiveChartsCore.Kernel.Sketches.IPolarChartView" />
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.ScalePixelsToData(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.IPolarChartView.ScalePixelsToData(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.ScaleDataToPixels(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)">
+            <inheritdoc cref="M:LiveChartsCore.Kernel.Sketches.IPolarChartView.ScaleDataToPixels(LiveChartsCore.Drawing.LvcPointD,System.Int32,System.Int32)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.CreateCoreChart">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.CreateCoreChart"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.ConfigureObserver(LiveChartsCore.Kernel.Observers.ChartObserver)">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.ConfigureObserver(LiveChartsCore.Kernel.Observers.ChartObserver)"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.InitializeObservedProperties">
+            <inheritdoc cref="M:LiveChartsGeneratedCode.SourceGenChart.InitializeObservedProperties"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.fitToBounds">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.FitToBounds"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.totalAngle">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.TotalAngle"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.innerRadius">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.InnerRadius"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.initialRotation">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.InitialRotation"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.angleAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.AngleAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.radiusAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.RadiusAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.FitToBoundsProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.FitToBounds"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.FitToBounds">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.FitToBounds"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.TotalAngleProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.TotalAngle"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.TotalAngle">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.TotalAngle"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.InnerRadiusProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.InnerRadius"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.InnerRadius">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.InnerRadius"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.InitialRotationProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.InitialRotation"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.InitialRotation">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.InitialRotation"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.AngleAxesProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.AngleAxes"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.AngleAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.AngleAxes"/>
+        </member>
+        <member name="F:LiveChartsGeneratedCode.SourceGenPolarChart.RadiusAxesProperty">
+            <summary>
+               The <see cref="P:LiveChartsGeneratedCode.SourceGenPolarChart.RadiusAxes"/> property definition.
+            </summary>
+        </member>
+        <member name="P:LiveChartsGeneratedCode.SourceGenPolarChart.RadiusAxes">
+            <inheritdoc cref="P:LiveChartsCore.Kernel.Sketches.IPolarChartView.RadiusAxes"/>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.#ctor(System.IntPtr)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the Xamarin Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="M:LiveChartsGeneratedCode.SourceGenPolarChart.#ctor(ObjCRuntime.NativeHandle)">
+            <summary>
+            Native constructor, do not use explicitly.
+            </summary>
+            <remarks>
+            Used by the .NET Runtime to materialize native 
+            objects that may have been collected in the managed world.
+            </remarks>
+        </member>
+        <member name="T:Uno.Resizetizer.__LegacyResizetizerSupport__">
+            <summary>
+            This is added to ensure the Uno.Resizetizer namespace is present to avoid breaking any applications.
+            </summary>
+        </member>
+    </members>
+</doc>

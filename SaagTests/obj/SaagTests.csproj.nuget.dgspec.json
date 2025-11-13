@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Pimini\\source\\repos\\repos\\SaagTests\\SaagTests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Pimini\\source\\repos\\repos\\SaagTests\\SaagTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Pimini\\source\\repos\\repos\\SaagTests\\SaagTests.csproj",
+        "projectName": "SaagTests",
+        "projectPath": "C:\\Users\\Pimini\\source\\repos\\repos\\SaagTests\\SaagTests.csproj",
+        "packagesPath": "C:\\Users\\Pimini\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Pimini\\source\\repos\\repos\\SaagTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Pimini\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {
+              "C:\\Users\\Pimini\\source\\repos\\repos\\Saag\\Saag.csproj": {
+                "projectPath": "C:\\Users\\Pimini\\source\\repos\\repos\\Saag\\Saag.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[16.5.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.12.0, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[3.16.1, )"
+            },
+            "OxyPlot.Wpf": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "System.Data.SQLite": {
+              "target": "Package",
+              "version": "[1.0.119, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Pimini\\source\\repos\\repos\\Saag\\Saag.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Pimini\\source\\repos\\repos\\Saag\\Saag.csproj",
+        "projectName": "Saag",
+        "projectPath": "C:\\Users\\Pimini\\source\\repos\\repos\\Saag\\Saag.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    }
+  }
+}
